@@ -17,7 +17,7 @@ Welcome to the CardiacRecorder wiki!
 
 * [Task Distribution]()
 
-*![Image](https://user-images.githubusercontent.com/ashfaq099/CardiacRecorder/Images/mockup.png)
+*[Image](https://user-images.githubusercontent.com/ashfaq099/CardiacRecorder/Images/mockup.png)
 
 
 
