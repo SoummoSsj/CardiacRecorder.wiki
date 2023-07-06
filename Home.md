@@ -17,7 +17,7 @@ Welcome to the CardiacRecorder wiki!
 
 * [Task Distribution]()
 
-*[Story Boarding ](![storyboarding ](https://github.com/SoummoSsj/CardiacRecorder/assets/126937098/9f503cf5-9ec3-45b0-a800-2a68f77de80f))
+*[Story Boarding ]![storyboarding ](https://github.com/SoummoSsj/CardiacRecorder/assets/126937098/9f503cf5-9ec3-45b0-a800-2a68f77de80f)
 
 
 
