@@ -26,9 +26,10 @@ Welcome to the CardiacRecorder wiki!
 
 
 
+
 ## Testing Video (Unit Testing, Intent Testing)
 * [Unit Testing Video](https://youtu.be/ii_Nl5vfxw8)
-* [Intent Testing Video]()
+* [Intent Testing Video](https://youtu.be/X4v_JlfSEEo)
 
 
 
