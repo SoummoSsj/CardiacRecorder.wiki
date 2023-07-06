@@ -12,10 +12,10 @@ Welcome to the CardiacRecorder wiki!
 
 ## Important Links
 
-* [UML](https://user-images.githubusercontent.com/ashfaq099/CardiacRecorder/Images/mockup.png)
+* [UML]()
 
 
-* [Task Distribution]()
+* [Task Distribution](https://github.com/users/SoummoSsj/projects/1)
 
 
 * [Mock Up](https://user-images.githubusercontent.com/126937098/251373203-753bee82-22f3-4044-ae53-7119050f0841.jpg)
