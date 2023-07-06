@@ -20,6 +20,17 @@ Welcome to the CardiacRecorder wiki!
 
 * [Mock Up](https://user-images.githubusercontent.com/126937098/251373203-753bee82-22f3-4044-ae53-7119050f0841.jpg)
 
+## Final Project Video
+
+
+
+
+
+## Testing Video (Unit Testing, Intent Testing)
+* [Unit Testing Video](https://youtu.be/ii_Nl5vfxw8)
+* [Intent Testing Video]()
+
+
 
 
 
