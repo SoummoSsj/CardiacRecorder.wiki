@@ -12,7 +12,8 @@ Welcome to the CardiacRecorder wiki!
 
 ## Important Links
 
-*[![UML](https://user-images.githubusercontent.com/ashfaq099/CardiacRecorder/images/uml-image.png)](https://github.com/SoummoSsj/CardiacRecorder)
+*[UML](https://user-images.githubusercontent.com/ashfaq099/CardiacRecorder/images/uml-image.png)
+
 
 * [Task Distribution]()
 
