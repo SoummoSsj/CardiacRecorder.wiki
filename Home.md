@@ -17,7 +17,8 @@ Welcome to the CardiacRecorder wiki!
 
 * [Task Distribution]()
 
-* [Story Boarding]()
+* [![Story Boarding](https://user-images.githubusercontent.com/ashfaq099/CardiacRecorder/Images/mockup.png)](https://user-images.githubusercontent.com/ashfaq099/CardiacRecorder/Images/mockup.png)
+
 
 
 
