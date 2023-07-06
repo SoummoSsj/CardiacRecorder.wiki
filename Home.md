@@ -10,3 +10,11 @@ Welcome to the CardiacRecorder wiki!
 | Roll : 1907099  | Roll : 1907105  |
 | Github Profile :[Ashfaq](https://github.com/ashfaq099)  | Github Profile :[Soummo](https://github.com/SoummoSsj)  |
 
+## Important Links
+
+*[UML](https://www.figma.com/file/VlawQO1BoDys2ym1zJSU22/Untitled?type=design&node-id=0-1&mode=design&t=6IT8TxTTazcY5teS-0)
+* [Task Distribution]()
+
+* [Story Boarding]()
+
+
