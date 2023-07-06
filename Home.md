@@ -22,7 +22,7 @@ Welcome to the CardiacRecorder wiki!
 
 ## Final Project Video
 
-
+[Project Demo](https://youtu.be/LzszQE8aYGw)
 
 
 
